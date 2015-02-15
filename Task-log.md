@@ -1,5 +1,4 @@
-Welcome to the MuResearch wiki!
-2/15 Task
+02/15 Task
 Install Drupal:
 https://www.drupal.org/documentation/install
 
